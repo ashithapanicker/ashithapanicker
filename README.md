@@ -38,7 +38,7 @@ Welcome to my GitHub! I'm a BCA graduate with a Professional Cybersecurity Certi
 - Splunk (log analysis, SPL basics)
 - Nmap (network scanning)
 - Wireshark (packet analysis)
-updating my skills everyday
+- updating my skills everyday
 
 ---
 
