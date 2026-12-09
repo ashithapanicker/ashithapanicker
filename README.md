@@ -20,8 +20,7 @@ Welcome to my GitHub! I'm a BCA graduate with a Professional Cybersecurity Certi
 ### 🎯 Career Interests
 
 -  SOC Analyst (L1)
--  Cybersecurity Analyst
-
+-  Cybersecurity Analyst 
 ---
 
 ### 🛠️ Technical Skills
@@ -39,6 +38,7 @@ Welcome to my GitHub! I'm a BCA graduate with a Professional Cybersecurity Certi
 - Splunk (log analysis, SPL basics)
 - Nmap (network scanning)
 - Wireshark (packet analysis)
+updating my skills everyday
 
 ---
 
